@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elektra in Friesland — Van A tot Z Installatie</title>
+<meta name="description" content="Elektra in heel Friesland. De keuken, licht of een laadpaal. Je hoort de prijs voordat het begint. Bel of app 06 27362142.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icoon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <div class="wrap kop-binnen">
+    <a class="merk" href="index.html"><img src="logo.svg" alt="Van A tot Z Installatie"></a>
+    <nav class="menu">
+      <a href="loodgieter.html">Loodgieter</a>
+      <a href="badkamer.html">Badkamer</a>
+      <a href="elektra.html" aria-current="page">Elektra</a>
+    </nav>
+    <a class="bel-kop" href="tel:+31627362142">06 27362142</a>
+  </div>
+</header>
+
+<main class="wrap pagina">
+  <article>
+    <p class="kicker">Elektra · heel Friesland</p>
+    <h1>Stroom die je huis aankan.</h1>
+    <p class="lead">De keuken trekt de groep er niet steeds uit. Er is plek voor een laadpaal. Het licht zit waar jij het nodig hebt. Je hoort de prijs voordat het begint.</p>
+    <div class="acties">
+      <a class="bel" href="tel:+31627362142">Bel 06 27362142</a>
+      <a class="app" href="https://wa.me/31627362142?text=Hallo%2C%20ik%20heb%20een%20elektraklus%20in%20Friesland.">App de klus</a>
+    </div>
+    <p class="uren">Doordeweeks van 7 tot 21 uur, zaterdag van 8 tot 18 uur. Voor een lekkage: <a href="loodgieter.html">loodgieter</a>.</p>
+    <div class="vak">
+      <ul>
+        <li>De keuken of de laadpaal trekt de groep er niet steeds uit</li>
+        <li>Licht op de plek waar jij het wilt</li>
+        <li>Een groepenkast die bij het huis past</li>
+        <li>Je weet vooraf wat het kost</li>
+      </ul>
+    </div>
+  </article>
+  <aside class="zij">
+    <h2>Wat heb je nodig?</h2>
+    <p>Naam, plaats en wat er aan de hand is. Je hoort terug op het nummer dat je invult.</p>
+    <form id="aanvraag">
+      <input type="hidden" name="vak" value="Elektra">
+      <label>Naam <input name="naam" autocomplete="name" placeholder="Je naam" required></label>
+      <label>Telefoon <input name="telefoon" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jouw nummer" required></label>
+      <label>Plaats <input name="plaats" autocomplete="address-level2" placeholder="Je plaats in Friesland" required></label>
+      <label>Wat is er aan de hand <textarea name="klus" rows="4" placeholder="Bijvoorbeeld de keuken, een laadpaal of licht" required></textarea></label>
+      <p class="fout" id="fout" role="status"></p>
+      <button class="verstuur" type="submit">Stuur via WhatsApp</button>
+      <p class="hint">Dit opent WhatsApp met je tekst. Geen WhatsApp? <a href="tel:+31627362142">Bel 06 27362142</a>.</p>
+    </form>
+  </aside>
+</main>
+
+<footer class="wrap voet">
+  <span>Van A tot Z Installatie<br>Kloosterhof 19, 8603 XD Sneek<br>We werken bij je thuis.<br><a href="tel:+31627362142">06 27362142</a></span>
+  <span>KvK 91679133<br>btw NL004908861B41</span>
+</footer>
+<div class="balk">
+  <a class="bel" href="tel:+31627362142">Bellen</a>
+  <a class="app" href="https://wa.me/31627362142?text=Hallo%2C%20ik%20heb%20een%20elektraklus%20in%20Friesland.">Appen</a>
+</div>
+<script src="aanvraag.js"></script>
+</body>
+</html>

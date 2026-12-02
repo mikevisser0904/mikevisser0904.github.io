@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loodgieter in Friesland — Van A tot Z Installatie</title>
+<meta name="description" content="Loodgieter in heel Friesland, vanuit Sneek. Lekkage, afvoer, kraan, toilet, warm water en verwarming. Je hoort de prijs vooraf. Bel of app 06 27362142.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icoon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <div class="wrap kop-binnen">
+    <a class="merk" href="index.html"><img src="logo.svg" alt="Van A tot Z Installatie"></a>
+    <nav class="menu">
+      <a href="loodgieter.html" aria-current="page">Loodgieter</a>
+      <a href="badkamer.html">Badkamer</a>
+      <a href="elektra.html">Elektra</a>
+    </nav>
+    <a class="bel-kop" href="tel:+31627362142">06 27362142</a>
+  </div>
+</header>
+
+<main class="wrap pagina">
+  <article>
+    <p class="kicker">Loodgieter · heel Friesland</p>
+    <h1>Loodgieter in Friesland.</h1>
+    <p class="lead">Lekkage, een dichte afvoer, een kraan of toilet, of geen warm water. Vanuit Sneek, bij je thuis. Je hoort de prijs voordat het begint.</p>
+    <div class="acties">
+      <a class="bel" href="tel:+31627362142">Bel 06 27362142</a>
+      <a class="app" href="https://wa.me/31627362142?text=Hallo%2C%20ik%20heb%20een%20loodgieter%20nodig%20in%20Friesland.">App de klus</a>
+    </div>
+    <p class="uren">Lekt het nu, bel. Doordeweeks van 7 tot 21 uur, zaterdag van 8 tot 18 uur.</p>
+    <div class="vak">
+      <ul>
+        <li><a href="#aanvraag" data-klus="Er lekt iets."><strong>Lekkage.</strong> Water op een plek waar het niet hoort.</a></li>
+        <li><a href="#aanvraag" data-klus="De afvoer of het toilet zit verstopt."><strong>Afvoer.</strong> Gootsteen, douche of toilet loopt niet weg.</a></li>
+        <li><a href="#aanvraag" data-klus="De kraan of het toilet doet het niet goed."><strong>Kraan of toilet.</strong> Hij drupt, loopt door, of zit los.</a></li>
+        <li><a href="#aanvraag" data-klus="Er is geen warm water."><strong>Warm water.</strong> De kraan blijft koud.</a></li>
+        <li><a href="#aanvraag" data-klus="De verwarming wordt niet warm."><strong>Verwarming.</strong> De radiator blijft koud.</a></li>
+        <li><a href="#aanvraag" data-klus="Ik wil een nieuwe leiding."><strong>Nieuwe leiding.</strong> Naar de keuken, de badkamer of de verdeler.</a></li>
+      </ul>
+    </div>
+    <p class="gebied">Loodgieter in Leeuwarden, Sneek, Heerenveen, Drachten, Harlingen, Bolsward, Joure, Lemmer, Dokkum en Franeker. Staat je plaats er niet bij, bel of app toch.</p>
+  </article>
+  <aside class="zij">
+    <h2>Geef de klus door.</h2>
+    <p>Naam, plaats en wat er aan de hand is. Je hoort terug op het nummer dat je invult.</p>
+    <form id="aanvraag">
+      <input type="hidden" name="vak" value="Loodgieter">
+      <label>Naam <input name="naam" autocomplete="name" placeholder="Je naam" required></label>
+      <label>Telefoon <input name="telefoon" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jouw nummer" required></label>
+      <label>Plaats <input name="plaats" autocomplete="address-level2" placeholder="Je plaats in Friesland" required></label>
+      <div class="keuzes" role="group" aria-label="Soort klus">
+        <button type="button" data-klus="Er lekt iets.">Lekkage</button>
+        <button type="button" data-klus="De afvoer of het toilet zit verstopt.">Afvoer</button>
+        <button type="button" data-klus="De kraan of het toilet doet het niet goed.">Kraan of toilet</button>
+        <button type="button" data-klus="Er is geen warm water.">Geen warm water</button>
+        <button type="button" data-klus="De verwarming wordt niet warm.">Verwarming</button>
+        <button type="button" data-klus="Ik wil een nieuwe leiding.">Nieuwe leiding</button>
+      </div>
+      <label>Wat is er aan de hand <textarea name="klus" rows="4" placeholder="Bijvoorbeeld: er lekt water uit het plafond" required></textarea></label>
+      <p class="fout" id="fout" role="status"></p>
+      <button class="verstuur" type="submit">Stuur via WhatsApp</button>
+      <p class="hint">Dit opent WhatsApp met je tekst. Geen WhatsApp? <a href="tel:+31627362142">Bel 06 27362142</a>.</p>
+    </form>
+  </aside>
+</main>
+
+<footer class="wrap voet">
+  <span>Van A tot Z Installatie<br>Kloosterhof 19, 8603 XD Sneek<br>We werken bij je thuis.<br><a href="tel:+31627362142">06 27362142</a></span>
+  <span>KvK 91679133<br>btw NL004908861B41</span>
+</footer>
+<div class="balk">
+  <a class="bel" href="tel:+31627362142">Bellen</a>
+  <a class="app" href="https://wa.me/31627362142?text=Hallo%2C%20ik%20heb%20een%20loodgieter%20nodig%20in%20Friesland.">Appen</a>
+</div>
+<script src="aanvraag.js"></script>
+</body>
+</html>
